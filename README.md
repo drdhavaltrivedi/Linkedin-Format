@@ -1,28 +1,3 @@
-<div align="center">
-  <img src="https://bolt.new/static/og_default.png" alt="LinkedIn Formatter Tool" width="100%" />
-</div>
-
-<h1 align="center">LinkedIn Posts Formatter & Preview Tool 🚀</h1>
-
-<p align="center">
-  <strong>Draft, auto-format, and heavily style your LinkedIn posts before publishing with a perfect 1-to-1 preview.</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/drdhavaltrivedi/Linkedin-Format/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
-  </a>
-  <a href="https://reactjs.org/">
-    <img src="https://img.shields.io/badge/React-18.x-61dafb.svg?logo=react" alt="React 18" />
-  </a>
-  <a href="https://vitejs.dev/">
-    <img src="https://img.shields.io/badge/Build-Vite-646cff.svg?logo=vite" alt="Vite" />
-  </a>
-  <a href="https://tailwindcss.com/">
-    <img src="https://img.shields.io/badge/Styles-TailwindCSS-06B6D4.svg?logo=tailwind-css" alt="Tailwind CSS" />
-  </a>
-</p>
-
 ## ✨ Why this tool?
 
 Writing natively on LinkedIn can be tricky when it comes to styling text (like bold or italic) without a 3rd party font-generator, and spacing issues are common due to LinkedIn's text-collapsing rules.
