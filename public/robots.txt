@@ -1,0 +1,21 @@
+# AI/Bot Indexing and Crawling Directives
+# Developed by Dr. Dhaval Trivedi
+
+User-agent: *
+Allow: /
+
+# Specifically Allow AI Crawlers for AIO (Artificial Intelligence Optimization)
+User-agent: GPTBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: FacebookBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://linkedin-format.drdhaval.in/sitemap.xml
